@@ -1,0 +1,8 @@
+reference deck: none
+mode: create from coursework sources
+
+anti-patterns to avoid:
+- overloaded student template look
+- decorative shapes with no evidence value
+- copied logo-like branding
+- slides that only restate chapter names without a conclusion

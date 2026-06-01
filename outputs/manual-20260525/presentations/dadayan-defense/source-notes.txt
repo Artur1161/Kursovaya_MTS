@@ -1,0 +1,31 @@
+source 1:
+- file: C:/Users/vadim/Desktop/###/output/doc/kursovaya_dadayan.docx
+- role: main narrative source for topic, relevance, goal, tasks, chapters and conclusions
+
+source 2:
+- file: C:/Users/vadim/Desktop/###/materials/Задание на КР ПМ.05 Дадаян.docx
+- role: confirms theme, protection date, practical requirements and required functions
+
+source 3:
+- file: C:/Users/vadim/Desktop/###/materials/план курсовой дадаян.docx
+- role: confirms initial problem statement, practical significance and task framing
+
+source 4:
+- files:
+  - C:/Users/vadim/Desktop/###/output/screenshots/main_window.png
+  - C:/Users/vadim/Desktop/###/output/screenshots/request_form.png
+  - C:/Users/vadim/Desktop/###/output/screenshots/reports_window.png
+- role: real proof objects for implemented UI
+
+source 5:
+- file: C:/Users/vadim/Desktop/###/data/crm_lite.db
+- role: factual counts for entities, records and statuses used in the deck
+
+reference audit:
+- no external reference deck supplied
+- presentation is built from scratch
+- visual system should be simple, readable and defense-oriented, not template-following
+
+identity asset policy:
+- do not embed or reconstruct MTS logo
+- do not use unofficial product marks

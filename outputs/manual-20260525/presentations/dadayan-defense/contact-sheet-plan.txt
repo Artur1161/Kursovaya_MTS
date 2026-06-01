@@ -1,0 +1,17 @@
+expected slide count: 8
+
+layout families:
+1. cover with thesis and project meta
+2. left-argument / right-effects composition
+3. two-panel goal/tasks composition
+4. horizontal workflow block composition
+5. database facts with vertical metric rail
+6. screenshot comparison composition
+7. screenshot plus evidence rail composition
+8. closing two-panel composition
+
+rhythm guardrails:
+- no three consecutive slides with the same macro-layout
+- screenshots only on slides where they are the main proof object
+- at least one slide with process blocks and one slide with metric cards
+- no filler appendix in this deck stage

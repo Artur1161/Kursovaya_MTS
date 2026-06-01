@@ -1,0 +1,41 @@
+thesis:
+- the coursework resulted in a working local CRM-lite application that automates registration, tracking and analysis of client requests for a sales department.
+
+audience:
+- course supervisor and defense commission
+
+one-line arc:
+- show the business problem, explain the chosen solution, prove implementation through UI and data, and finish with practical value.
+
+slide list:
+1. cover
+   claim: a local CRM-lite system was developed for automating request accounting in the sales department.
+   proof object: project title, technologies and author block.
+
+2. relevance
+   claim: manual request accounting in spreadsheets causes direct operational losses.
+   proof object: short list of concrete problems and business effects.
+
+3. goal and tasks
+   claim: the project goal was translated into a coherent implementation plan.
+   proof object: one goal statement and task list.
+
+4. solution logic
+   claim: the application covers the full life cycle of a request from intake to reporting.
+   proof object: staged workflow and component list.
+
+5. data model
+   claim: the database structure is sufficient for stable request tracking and reporting.
+   proof object: entity list, statuses and factual DB counts.
+
+6. main interface
+   claim: the main window and request form cover the core CRUD and tracking scenarios.
+   proof object: real screenshots of the implemented UI.
+
+7. reporting and testing
+   claim: the system produces useful reports and passed a technical smoke-check.
+   proof object: reports screenshot plus exact record counts and export fact.
+
+8. conclusion
+   claim: the resulting application is suitable for educational demonstration and practical prototype use.
+   proof object: achieved outcomes and next-step potential.

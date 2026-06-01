@@ -1,0 +1,20 @@
+@startuml
+actor "Менеджер" as Manager
+participant "MainWindow" as UI
+participant "RequestFormWindow" as Form
+participant "RequestRepository" as Repo
+database "SQLite" as DB
+
+Manager -> UI : Нажимает "Добавить заявку"
+UI -> Form : Открыть форму
+Manager -> Form : Заполняет поля и сохраняет
+Form -> Repo : create_request(payload)
+Repo -> DB : INSERT client/request/comment/history
+DB --> Repo : ok
+Repo --> Form : request_id
+Form --> UI : on_saved()
+UI -> Repo : list_requests()
+Repo -> DB : SELECT requests
+DB --> Repo : rows
+Repo --> UI : список заявок
+@enduml

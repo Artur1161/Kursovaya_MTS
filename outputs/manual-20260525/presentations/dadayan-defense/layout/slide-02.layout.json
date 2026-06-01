@@ -1,0 +1,934 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/57vuht",
+    "id": "57vuht",
+    "slide": 2,
+    "layoutId": "e5e203f4-87bc-4700-a099-f2e3c5cfce32",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "d5363bf2-078a-4945-b486-07c74cc141f1",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#F5F2EA",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "e5e203f4-87bc-4700-a099-f2e3c5cfce32",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "d5363bf2-078a-4945-b486-07c74cc141f1",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "d5363bf2-078a-4945-b486-07c74cc141f1",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tsvu9kni",
+      "id": "1",
+      "bbox": [
+        48,
+        26,
+        330,
+        20
+      ],
+      "geometry": "rect",
+      "text": "Защита курсового проекта",
+      "textPreview": "Защита курсового проекта",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 13,
+        "typeface": "Aptos",
+        "color": "#D52B1E",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Защита курсового проекта"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Защита курсового проекта",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "typeface": "Aptos",
+            "color": "#D52B1E",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Защита курсового проекта",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#D52B1E",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m1cfa9w3",
+      "id": "2",
+      "bbox": [
+        48,
+        52,
+        930,
+        68
+      ],
+      "geometry": "rect",
+      "text": "Актуальность темы",
+      "textPreview": "Актуальность темы",
+      "resolvedFontSize": 40,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 40,
+        "typeface": "Aptos Display",
+        "color": "#141414",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Актуальность темы"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Актуальность темы",
+          "resolvedTextStyle": {
+            "fontSize": 40,
+            "typeface": "Aptos Display",
+            "color": "#141414",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Актуальность темы",
+              "fontSize": 40,
+              "typeface": "Aptos Display",
+              "color": "#141414",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bm58z25k",
+      "id": "3",
+      "bbox": [
+        48,
+        126,
+        120,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#D52B1E",
+      "lineColor": "#D52B1E",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4vmtwra5",
+      "id": "4",
+      "bbox": [
+        48,
+        676,
+        1184,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#D8D0C2",
+      "lineColor": "#D8D0C2",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tgfmlkjm",
+      "id": "5",
+      "bbox": [
+        48,
+        683,
+        1040,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Источник: постановка задачи, план курсовой работы и пояснительная записка.",
+      "textPreview": "Источник: постановка задачи, план курсовой работы и пояснительная записка.",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 11,
+        "typeface": "Aptos",
+        "color": "#5B5852",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Источник: постановка задачи, план курсовой работы и пояснительная записка."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Источник: постановка задачи, план курсовой работы и пояснительная записка.",
+          "resolvedTextStyle": {
+            "fontSize": 11,
+            "typeface": "Aptos",
+            "color": "#5B5852",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Источник: постановка задачи, план курсовой работы и пояснительная записка.",
+              "fontSize": 11,
+              "typeface": "Aptos",
+              "color": "#5B5852"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mp0bi9s3",
+      "id": "6",
+      "bbox": [
+        1136,
+        683,
+        96,
+        18
+      ],
+      "geometry": "rect",
+      "text": "02",
+      "textPreview": "02",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 11,
+        "typeface": "Aptos",
+        "color": "#5B5852",
+        "bold": true,
+        "alignment": "right",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "02"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "02",
+          "resolvedTextStyle": {
+            "fontSize": 11,
+            "typeface": "Aptos",
+            "color": "#5B5852",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "02",
+              "fontSize": 11,
+              "typeface": "Aptos",
+              "color": "#5B5852",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bat47y1k",
+      "id": "7",
+      "bbox": [
+        48,
+        156,
+        1184,
+        80
+      ],
+      "geometry": "rect",
+      "fillColor": "#EFE8DC",
+      "lineColor": "#EFE8DC",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "8",
+      "bbox": [
+        74,
+        178,
+        1132,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Учет обращений в таблицах и переписке усложняет контроль, тормозит обработку заявок и не дает целостной истории работы с клиентом.",
+      "textPreview": "Учет обращений в таблицах и переписке усложняет контроль, тормозит обработку заявок и не дает целостной истории работы с клиентом.",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 24,
+        "typeface": "Aptos",
+        "color": "#141414",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Учет обращений в таблицах и переписке усложняет контроль, тормозит обработку заявок и не дает"
+          },
+          {
+            "index": 2,
+            "text": "целостной истории работы с клиентом."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Учет обращений в таблицах и переписке усложняет контроль, тормозит обработку заявок и не дает целостной истории работы с клиентом.",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Учет обращений в таблицах и переписке усложняет контроль, тормозит обработку заявок и не дает целостной истории работы с клиентом.",
+              "fontSize": 24,
+              "typeface": "Aptos",
+              "color": "#141414",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "9",
+      "bbox": [
+        48,
+        264,
+        560,
+        330
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D0C2",
+      "lineWidth": 1
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "10",
+      "bbox": [
+        76,
+        288,
+        500,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Проблемы ручного учета",
+      "textPreview": "Проблемы ручного учета",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "Aptos",
+        "color": "#141414",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Проблемы ручного учета"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Проблемы ручного учета",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Проблемы ручного учета",
+              "fontSize": 20,
+              "typeface": "Aptos",
+              "color": "#141414",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvy90je9",
+      "id": "11",
+      "bbox": [
+        76,
+        330,
+        500,
+        230
+      ],
+      "geometry": "rect",
+      "text": "• данные о клиентах и заявках разрознены по разным файлам и каналам связи;\n• сложно быстро найти нужное обращение и проверить его актуальный статус;\n• нет единой истории комментариев и смены этапов обработки;\n• подготовка отчетов требует ручной сверки и повторного ввода данных;",
+      "textPreview": "• данные о клиентах и заявках разрознены по разным файлам и каналам связи; | • сложно быстро найти нужное обращение и проверить его актуа...",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 22,
+        "typeface": "Aptos",
+        "color": "#141414",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 8,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• данные о клиентах и заявках разрознены по"
+          },
+          {
+            "index": 2,
+            "text": "разным файлам и каналам связи;"
+          },
+          {
+            "index": 3,
+            "text": "• сложно быстро найти нужное обращение и"
+          },
+          {
+            "index": 4,
+            "text": "проверить его актуальный статус;"
+          },
+          {
+            "index": 5,
+            "text": "• нет единой истории комментариев и смены этапов"
+          },
+          {
+            "index": 6,
+            "text": "обработки;"
+          },
+          {
+            "index": 7,
+            "text": "• подготовка отчетов требует ручной сверки и"
+          },
+          {
+            "index": 8,
+            "text": "повторного ввода данных;"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "• данные о клиентах и заявках разрознены по разным файлам и каналам связи;",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• данные о клиентах и заявках разрознены по разным файлам и каналам связи;",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#141414"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "• сложно быстро найти нужное обращение и проверить его актуальный статус;",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• сложно быстро найти нужное обращение и проверить его актуальный статус;",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#141414"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "• нет единой истории комментариев и смены этапов обработки;",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• нет единой истории комментариев и смены этапов обработки;",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#141414"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "• подготовка отчетов требует ручной сверки и повторного ввода данных;",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• подготовка отчетов требует ручной сверки и повторного ввода данных;",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#141414"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ra5gbq1o",
+      "id": "12",
+      "bbox": [
+        640,
+        264,
+        592,
+        330
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D0C2",
+      "lineWidth": 1
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2p8nqxs7",
+      "id": "13",
+      "bbox": [
+        668,
+        288,
+        530,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Операционные последствия",
+      "textPreview": "Операционные последствия",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 20,
+        "typeface": "Aptos",
+        "color": "#141414",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Операционные последствия"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Операционные последствия",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Операционные последствия",
+              "fontSize": 20,
+              "typeface": "Aptos",
+              "color": "#141414",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94fu18jq",
+      "id": "14",
+      "bbox": [
+        668,
+        330,
+        530,
+        230
+      ],
+      "geometry": "rect",
+      "text": "• увеличивается время регистрации и сопровождения обращения;\n• руководителю сложнее контролировать загрузку менеджеров и сроки реакции;\n• возрастает риск потери заявки или некорректного ответа клиенту;\n• аналитика по периоду и статусам становится запоздалой и неточной;",
+      "textPreview": "• увеличивается время регистрации и сопровождения обращения; | • руководителю сложнее контролировать загрузку менеджеров и сроки реакции;...",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 22,
+        "typeface": "Aptos",
+        "color": "#141414",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 8,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• увеличивается время регистрации и сопровождения"
+          },
+          {
+            "index": 2,
+            "text": "обращения;"
+          },
+          {
+            "index": 3,
+            "text": "• руководителю сложнее контролировать загрузку"
+          },
+          {
+            "index": 4,
+            "text": "менеджеров и сроки реакции;"
+          },
+          {
+            "index": 5,
+            "text": "• возрастает риск потери заявки или некорректного"
+          },
+          {
+            "index": 6,
+            "text": "ответа клиенту;"
+          },
+          {
+            "index": 7,
+            "text": "• аналитика по периоду и статусам становится"
+          },
+          {
+            "index": 8,
+            "text": "запоздалой и неточной;"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "• увеличивается время регистрации и сопровождения обращения;",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• увеличивается время регистрации и сопровождения обращения;",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#141414"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "• руководителю сложнее контролировать загрузку менеджеров и сроки реакции;",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• руководителю сложнее контролировать загрузку менеджеров и сроки реакции;",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#141414"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "• возрастает риск потери заявки или некорректного ответа клиенту;",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• возрастает риск потери заявки или некорректного ответа клиенту;",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#141414"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 4,
+          "text": "• аналитика по периоду и статусам становится запоздалой и неточной;",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Aptos",
+            "color": "#141414",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "• аналитика по периоду и статусам становится запоздалой и неточной;",
+              "fontSize": 22,
+              "typeface": "Aptos",
+              "color": "#141414"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

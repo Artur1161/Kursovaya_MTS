@@ -1,0 +1,27 @@
+{
+  "output": "C:\\Users\\vadim\\Desktop\\###\\outputs\\manual-20260524\\presentations\\defense\\output\\test_cyrillic.pptx",
+  "outputBytes": 11710,
+  "slideCount": 1,
+  "slideSize": {
+    "width": 1280,
+    "height": 720
+  },
+  "previewDir": "C:\\Users\\vadim\\Desktop\\###\\outputs\\manual-20260524\\presentations\\defense\\preview",
+  "previewPaths": [
+    "C:\\Users\\vadim\\Desktop\\###\\outputs\\manual-20260524\\presentations\\defense\\preview\\slide-01.png"
+  ],
+  "layoutDir": "C:\\Users\\vadim\\Desktop\\###\\outputs\\manual-20260524\\presentations\\defense\\layout",
+  "layoutResults": [
+    {
+      "layoutPath": "C:\\Users\\vadim\\Desktop\\###\\outputs\\manual-20260524\\presentations\\defense\\layout\\slide-01.layout.json"
+    }
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "requestedSlideNumber": 1,
+      "modulePath": "C:\\Users\\vadim\\Desktop\\###\\outputs\\manual-20260524\\presentations\\defense\\slides\\slide-01.mjs",
+      "exportName": "slide01"
+    }
+  ]
+}

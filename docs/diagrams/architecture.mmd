@@ -1,0 +1,6 @@
+flowchart LR
+    UI["Tkinter UI"] --> SRV["Сервисный слой"]
+    SRV --> REPO["Репозитории"]
+    REPO --> DB[("SQLite")]
+    CFG["Конфигурация"] --> UI
+    CFG --> SRV

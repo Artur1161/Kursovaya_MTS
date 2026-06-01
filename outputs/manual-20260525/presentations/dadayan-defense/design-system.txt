@@ -1,0 +1,49 @@
+slide size:
+- 1280x720
+
+background system:
+- warm light paper background: #f5f2ea
+- white cards for proof blocks: #ffffff
+
+typography:
+- title: Aptos Display, 38-52 px, black
+- body: Aptos, 18-24 px, dark gray
+- footnote / source: Aptos, 11-12 px
+- no decorative or pseudo-brand fonts
+
+palette:
+- text: #141414
+- muted text: #5b5852
+- accent: #d52b1e
+- soft divider: #d8d0c2
+- usage rule: mostly neutral slides with restrained red emphasis
+
+chart / diagram grammar:
+- no fake charts
+- workflow and architecture shown as simple blocks with direct labels
+- no low-value decorative connectors
+
+container grammar:
+- rectangular white panels with modest rounding only when needed
+- no heavy outlines
+- spacing carries hierarchy instead of visible boxes everywhere
+
+footer grammar:
+- source line on every slide
+- page marker on every slide
+
+allowed layout families:
+- cover with right-side meta panel
+- two-column argument slide
+- goal/tasks split panel
+- workflow block slide
+- database facts with metric cards
+- screenshot comparison slide
+- report screenshot plus testing facts
+- conclusion split panel
+
+banned motifs:
+- corporate logo imitation
+- purple default templates
+- generic consulting card grids repeated on every slide
+- screenshot walls without claims

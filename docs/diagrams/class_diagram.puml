@@ -1,0 +1,15 @@
+@startuml
+class MainWindow
+class RequestFormWindow
+class ReportsWindow
+class RequestRepository
+class ReportService
+class Database
+
+MainWindow --> RequestFormWindow
+MainWindow --> ReportsWindow
+MainWindow --> RequestRepository
+ReportsWindow --> ReportService
+RequestRepository --> Database
+ReportService --> Database
+@enduml

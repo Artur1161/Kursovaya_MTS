@@ -1,0 +1,36 @@
+task mode: create
+primary deck-profile: engineering-platform
+secondary profile gates: product-platform
+
+required proof objects:
+- cover slide with project thesis
+- problem/relevance slide
+- goal and tasks slide
+- solution architecture or workflow slide
+- data model / database slide
+- product proof slides with real UI screenshots
+- reporting and testing slide
+- conclusion slide
+
+source / asset requirements:
+- title, goal, tasks and relevance from output/doc/kursovaya_dadayan.docx
+- topic and constraints from materials/Задание на КР ПМ.05 Дадаян.docx
+- project scope from materials/план курсовой дадаян.docx
+- screenshots only from output/screenshots
+- DB facts only from data/crm_lite.db
+
+brand authenticity constraints:
+- no MTS logo or pseudo-logo
+- no invented app icons or mascots
+- MTS may be mentioned only in text as the business context of the coursework
+- brand cue limited to restrained red accent, without imitating official identity assets
+
+profile-specific QA gates:
+- slides must stay technically precise and not degrade into generic business slogans
+- every claim slide must reference a concrete system capability, table, screenshot or DB fact
+- screenshots must remain readable at normal slide scale
+- no decorative diagrams with unclear meaning
+
+known missing inputs:
+- no source template PPTX from the user
+- no official corporate identity pack
